@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.example.profilevalidator"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.myapplication"
+        applicationId = "com.example.profilevalidator"
         minSdk = 26
         targetSdk = 36 
         versionCode = 1
@@ -30,4 +30,11 @@ android {
     buildFeatures {
         compose = true
     }
+}
+dependencies {
+    // Aquí SÍ funciona el comando 'implementation'
+    implementation(libs.androidx.activity.compose)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.ui)
+    implementation(libs.androidx.material3)
 }

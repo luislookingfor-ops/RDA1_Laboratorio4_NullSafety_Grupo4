@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.profilevalidator
 
 import org.junit.Test
 
